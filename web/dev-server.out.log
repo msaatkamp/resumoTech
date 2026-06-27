@@ -1,0 +1,139 @@
+
+> resumo-tech-web@1.0.0 dev
+> next dev -p 3000 -H 127.0.0.1
+
+   ▲ Next.js 15.5.19
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.7s
+ ○ Compiling / ...
+ ✓ Compiled / in 7.3s (5812 modules)
+ GET / 200 in 823ms
+ GET / 200 in 10900ms
+ GET / 200 in 1003ms
+ ○ Compiling /docs/[...slug] ...
+ ✓ Compiled /docs/[...slug] in 3.6s (5832 modules)
+ GET /docs/javascript/javascript 200 in 4394ms
+ GET / 200 in 2990ms
+ GET / 200 in 2414ms
+ GET /docs/javascript/typescript 200 in 4431ms
+ GET /docs/algoritmos/raciocinio 200 in 190ms
+ ✓ Compiled in 23.8s (5848 modules)
+ GET /docs/algoritmos/raciocinio 200 in 780ms
+ ✓ Compiled in 1999ms (5848 modules)
+ GET /docs/algoritmos/raciocinio 200 in 824ms
+ GET / 200 in 2816ms
+ ✓ Compiled in 1771ms (5848 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 3.1s (6179 modules)
+ GET /docs/algoritmos/raciocinio 500 in 4552ms
+ GET /docs/algoritmos/raciocinio 500 in 957ms
+ GET /docs/algoritmos/raciocinio 500 in 929ms
+ GET /docs/algoritmos/raciocinio 500 in 855ms
+ ✓ Compiled in 2.2s (6099 modules)
+ GET /docs/algoritmos/raciocinio 200 in 559ms
+ GET / 200 in 46ms
+ GET /docs/javascript/javascript 200 in 51ms
+ GET /docs/javascript/leetcode 200 in 52ms
+ GET /docs/javascript/react 200 in 53ms
+ GET /docs/javascript/typescript 200 in 53ms
+ GET /docs/javascript/react-typescript 200 in 45ms
+ GET /docs/javascript/custom-hooks 200 in 45ms
+ GET /docs/javascript/angular 200 in 36ms
+ GET /docs/javascript/tanstack-query 200 in 36ms
+ GET /docs/javascript/react-router 200 in 37ms
+ GET /docs/javascript/testing-react 200 in 23ms
+ GET /docs/javascript/build-tools 200 in 24ms
+ GET /docs/javascript/performance-engine 200 in 25ms
+ GET /docs/javascript/nextjs 200 in 24ms
+ GET /docs/javascript/zustand 200 in 25ms
+ GET /docs/javascript/react-hook-form-zod 200 in 24ms
+ GET /docs/java/java 200 in 24ms
+ GET /docs/java/spring-boot 200 in 25ms
+ GET /docs/java/kotlin 200 in 26ms
+ GET /docs/README 200 in 20ms
+ GET /docs/big-o 200 in 22ms
+ GET /docs/README 200 in 22ms
+ GET /docs/php/php 200 in 19ms
+ GET /docs/algoritmos/big-o 200 in 19ms
+ GET /docs/big-o 200 in 17ms
+ GET / 200 in 17ms
+ GET /docs/javascript/javascript 200 in 19ms
+ GET /docs/javascript/leetcode 200 in 13ms
+ GET /docs/javascript/tanstack-query 200 in 12ms
+ GET /docs/javascript/react-router 200 in 11ms
+ GET /docs/javascript/performance-engine 200 in 17ms
+ GET /docs/javascript/nextjs 200 in 17ms
+ GET /docs/javascript/zustand 200 in 16ms
+ GET /docs/algoritmos/raciocinio 200 in 17ms
+ GET /docs/algoritmos/forca-bruta 200 in 21ms
+ GET /docs/algoritmos/hash-map 200 in 39ms
+ GET /docs/java/spring-boot 200 in 27ms
+ GET /docs/algoritmos/two-pointers 200 in 44ms
+ GET /docs/algoritmos/sliding-window 200 in 41ms
+ GET /docs/algoritmos/binary-search 200 in 41ms
+ GET /docs/algoritmos/linked-lists 200 in 42ms
+ GET /docs/algoritmos/backtracking 200 in 36ms
+ GET /docs/algoritmos/dfs 200 in 36ms
+ GET /docs/algoritmos/bfs 200 in 28ms
+ GET /docs/algoritmos/dynamic-programming 200 in 16ms
+ GET /docs/algoritmos/forca-bruta 200 in 43ms
+ GET /docs/algoritmos/big-o 200 in 47ms
+ GET /docs/algoritmos/README 200 in 12ms
+ GET /docs/javascript/build-tools 200 in 16ms
+ GET /docs/javascript/testing-react 200 in 15ms
+ GET /docs/javascript/angular 200 in 13ms
+ GET /docs/javascript/custom-hooks 200 in 13ms
+ GET /docs/javascript/react-typescript 200 in 13ms
+ GET /docs/javascript/react 200 in 12ms
+ GET /docs/javascript/typescript 200 in 13ms
+ GET /docs/javascript/react-hook-form-zod 200 in 14ms
+ GET /docs/java/kotlin 200 in 10ms
+ GET /docs/docs/glossario 200 in 11ms
+ GET /docs/docs/CHANGELOG 200 in 12ms
+ GET /docs/docs/guia-basico-original 200 in 13ms
+ GET /docs/docs/TODO 200 in 12ms
+ ✓ Compiled in 1650ms (6099 modules)
+ GET /docs/algoritmos/README 200 in 356ms
+ GET /docs/algoritmos/big-o 200 in 363ms
+ GET /docs/algoritmos/raciocinio 200 in 374ms
+ GET /docs/forca-bruta 200 in 18ms
+ GET /docs/raciocinio 200 in 18ms
+ GET /docs/README 200 in 19ms
+ GET /docs/algoritmos/raciocinio 200 in 14ms
+ GET /docs/algoritmos/forca-bruta 200 in 14ms
+ GET /docs/hash-map 200 in 10ms
+ GET /docs/dynamic-programming 200 in 12ms
+ GET /docs/dynamic-programming 404 in 121ms
+ GET /docs/javascript/javascript 200 in 317ms
+ GET /docs/javascript/leetcode 200 in 319ms
+ GET /docs/javascript/typescript 200 in 319ms
+ GET /docs/javascript/react 200 in 320ms
+ ○ Compiling /_error ...
+ GET / 500 in 913ms
+ GET /docs/javascript/tanstack-query 200 in 447ms
+ GET /docs/javascript/angular 200 in 448ms
+ GET /docs/javascript/custom-hooks 200 in 448ms
+ GET /docs/javascript/react-typescript 200 in 452ms
+ ✓ Compiled /_error in 2.4s (6195 modules)
+ ✓ Compiled in 2.2s (6099 modules)
+ ✓ Compiled in 1527ms (6099 modules)
+ ✓ Compiled in 1091ms (6099 modules)
+ GET / 200 in 1826ms
+ GET / 200 in 1060ms
+ ✓ Compiled in 2.6s (6099 modules)
+ ✓ Compiled in 1164ms (6099 modules)
+ GET /docs/javascript/react-typescript 200 in 418ms
+ GET /docs/javascript/nextjs 200 in 390ms
+ GET /docs/javascript/performance-engine 200 in 401ms
+ ✓ Compiled in 2.8s (6099 modules)
+ ✓ Compiled in 4.6s (6099 modules)
+ ✓ Compiled in 3.4s (6106 modules)
+ ○ Compiling /_error ...
+ GET /docs/javascript/zustand 500 in 12864ms
+ ✓ Compiled /_error in 2s (6186 modules)
+ GET /docs/javascript/zustand 500 in 3791ms
+ GET /docs/algoritmos/javascript-cheat-sheet 500 in 737ms
+[?25h
